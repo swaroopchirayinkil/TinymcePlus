@@ -1,0 +1,10 @@
+{
+	"author": "swaroopchirayinkil",
+	"email": "",
+	"website": "https://www.tinymce.com",
+	"version": "6.0.0",
+	"releaseDate": "2026-01-28",
+	"license": "LGPL 2.1",
+	"compatible": "3.14",
+	"notes": "Major update: Added 30+ professional editing features including advanced formatting (fonts, colors, subscript/superscript), media embedding, code highlighting with 20+ languages, productivity tools (search/replace, word count, fullscreen, auto-save), image editing, special characters, emoticons, templates, and comprehensive HTML editing capabilities."
+}
