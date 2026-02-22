@@ -1,0 +1,18 @@
+{
+	"plugin-data":
+	{
+		"name": "TinyMCE Plus",
+		"description": "Enhanced HTML Editor with 30+ features including advanced formatting, media embedding, code highlighting, productivity tools, and comprehensive content editing capabilities. Perfect for users who want professional-grade WYSIWYG editing."
+	},
+	"toolbar-main": "Main Toolbar",
+	"toolbar-paragraph": "Paragraph Toolbar",
+	"toolbar-insert": "Insert & Tools Toolbar",
+	"toolbar-top": "Toolbar top",
+	"toolbar-bottom": "Toolbar bottom",
+	"font-families": "Font Families",
+	"font-sizes": "Font Sizes",
+	"custom-colors": "Custom Color Palette",
+	"autosave-interval": "Auto-save Interval",
+	"codesample-languages": "Code Sample Languages",
+	"codesample-supported-laguages": "Programming languages supported by Prism syntax highlighter. Format: Display Name language_code"
+}

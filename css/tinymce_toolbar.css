@@ -1,0 +1,40 @@
+/* Remove top border from toolbars for cleaner look */
+.tox .tox-toolbar,
+.tox .tox-toolbar__overflow,
+.tox .tox-toolbar__primary {
+	border-top: none !important;
+}
+
+/* Ensure proper spacing between toolbar rows */
+.tox .tox-toolbar-overlord {
+	background-color: #fff;
+}
+
+/* Status bar styling for word count */
+.tox .tox-statusbar {
+	border-top: 1px solid #ccc;
+	padding: 8px;
+	font-size: 12px;
+	color: #666;
+}
+
+/* Better button grouping visual separation */
+.tox .tox-toolbar__group:not(:last-of-type) {
+	border-right: 1px solid #e3e3e3;
+}
+
+/* Fullscreen mode adjustments */
+.tox.tox-fullscreen {
+	z-index: 10000;
+}
+
+.tox.tox-fullscreen .tox-editor-container {
+	height: 100vh !important;
+}
+
+/* Responsive toolbar for smaller screens */
+@media (max-width: 768px) {
+	.tox .tox-toolbar__group {
+		flex-wrap: wrap;
+	}
+}
